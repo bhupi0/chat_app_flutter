@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "17989293959",
+    "project_id": "chatappflutter-36bb4",
+    "storage_bucket": "chatappflutter-36bb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17989293959:android:e33a684ec3b9d4e7612522",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "17989293959-9gnb5am7lq0f96u3909740a9c85v5bnf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo7406JynN2Zf1QrY_fPVViGoGXus0XwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "17989293959-9gnb5am7lq0f96u3909740a9c85v5bnf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
